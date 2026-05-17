@@ -8,7 +8,7 @@ O menu deve oferecer as seguintes opções:
 4. Listar contatos - deve listar os contatos em ordem alfabética.
 5. Remover contato - deve remover um contato existente.
 6. Sair.
-Usar funções.
+Usar funções....
 """
 # Remove um contato da agenda pelo nome
 def removeContato(agenda):
