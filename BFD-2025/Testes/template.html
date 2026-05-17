@@ -1,0 +1,22 @@
+<h2>Comentários</h2>
+<ul>
+  {% for comentario in comentarios %}
+    <li>{{ comentario.autor }}: {{ comentario.texto }}</li>
+  {% empty %}
+    <li>Nenhum comentário disponível.</li>
+  {% endfor %}
+</ul>
+
+
+
+<h2>Enviar Comentário</h2>
+<form method="POST">
+  {% csrf_token %}
+  <label>Autor:</label><br>
+  <input type="text" name="autor"><br><br>
+
+  <label>Texto:</label><br>
+  <textarea name="texto"></textarea><br><br>
+
+  <button type="submit">Enviar</button>
+</form>

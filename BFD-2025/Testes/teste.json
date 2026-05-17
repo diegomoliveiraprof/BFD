@@ -1,0 +1,69 @@
+{
+  "Curso": "Programação Python POO",
+  "estudantes": 30,
+  "ementa": [
+    "Estrutura de dados",
+    "Python Básico",
+    "Python POO",
+    "Web Services",
+    "Banco de Dados"
+  ],
+  "ativo": true
+}
+
+
+{
+  "id": 123,
+  "nome": "Fulano",
+  "email": "Fulano@email.com"
+}
+
+
+https://viacep.com.br/ws/72320-328/json/
+{
+  "cep": "72320-328",
+  "logradouro": "Quadra QI 416 Área Especial",
+  "complemento": "s/n CBM",
+  "unidade": "",
+  "bairro": "Samambaia Norte (Samambaia)",
+  "localidade": "Brasília",
+  "uf": "DF",
+  "estado": "Distrito Federal",
+  "regiao": "Centro-Oeste",
+  "ibge": "5300108",
+  "gia": "",
+  "ddd": "61",
+  "siafi": "9701"
+}
+
+{
+  "copyright": "Pascal Fouquet",
+  "date": "2025-09-27",
+  "explanation": "On the morning of September 24 a rocket crosses the bright solar disk in this long range telescopic snapshot captured from Orlando, Florida. That's about 50 miles north of its Kennedy Space Center launch site. This rocket carried three new space weather missions to space. Signals have now been successfully acquired from all three - NASA's Interstellar Mapping and Acceleration Probe, NASA’s Carruthers Geocorona Observatory, and the National Oceanic and Atmospheric Administration (NOAA) Space Weather Follow-On Lagrange 1 (SWFO-L1) - as they begin their journey to L1, an Earth-Sun lagrange point. L1 is about 1.5 million kilometers in the sunward direction from planet Earth. Appropriately, major space weather influencers, aka dark sunspots in active regions across the Sun, are posing with the transiting rocket. In fact, large active region AR4225 is just right of the rocket's nose.",
+  "hdurl": "https://apod.nasa.gov/apod/image/2509/IMAP-IG2-001.JPG",
+  "media_type": "image",
+  "service_version": "v1",
+  "title": "A Rocket in the Sun",
+  "url": "https://apod.nasa.gov/apod/image/2509/IMAP-IG2-001_1024.JPG"
+}
+
+{
+  "id":14,
+  "title":"Classic High-Waisted Athletic Shorts",
+  "slug":"classic-high-waisted-athletic-shorts",
+  "price":43,
+  "description":"Stay comfortable and stylish with our Classic High-Waisted Athletic Shorts. Designed for optimal movement and versatility, these shorts are a must-have for your workout wardrobe. Featuring a figure-flattering high waist, breathable fabric, and a secure fit that ensures they stay in place during any activity, these shorts are perfect for the gym, running, or even just casual wear.",
+  "category":{
+    "id":1,
+    "name":"Clothes",
+    "slug":"clothes",
+    "image":"https://i.imgur.com/QkIa5tT.jpeg",
+    "creationAt":"2025-09-28T11:18:06.000Z",
+    "updatedAt":"2025-09-28T11:18:06.000Z"
+  },
+  "images":["https://i.imgur.com/eGOUveI.jpeg","https://i.imgur.com/UcsGO7E.jpeg","https://i.imgur.com/NLn4e7S.jpeg"],
+  "creationAt":"2025-09-28T11:18:06.000Z",
+  "updatedAt":"2025-09-28T11:18:06.000Z"
+}
+----
+
